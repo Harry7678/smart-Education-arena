@@ -1,0 +1,246 @@
+/* SEA Teacher Dashboard — approved reference layout */
+.sea-teacher-app-shell{display:block!important;width:100%!important;margin:0!important;padding:0!important;min-height:100vh!important;background:#f2f5fc!important}
+.sea-teacher-app-shell>.sea-session-bar{display:none!important}
+.sea-teacher-dashboard{--sea-navy:#061b45;--sea-navy-deep:#041438;--sea-blue:#0864f5;--sea-text:#0c1e4b;--sea-muted:#65718e;--sea-border:#e3e9f5;position:relative;display:grid;grid-template-columns:210px minmax(0,1fr);grid-template-rows:76px minmax(0,1fr);min-height:100vh;width:100%;background:#f2f5fc;color:var(--sea-text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:14px;line-height:1.4;overflow-x:hidden}
+.sea-teacher-dashboard *{box-sizing:border-box}
+.sea-teacher-dashboard button,.sea-teacher-dashboard input,.sea-teacher-dashboard select{font:inherit}
+.sea-teacher-dashboard button{cursor:pointer}
+.sea-teacher-sidebar{grid-column:1;grid-row:1/3;position:sticky;top:0;height:100vh;min-height:640px;display:flex;flex-direction:column;padding:16px 12px 18px;background:linear-gradient(180deg,#061a43 0%,#04163b 100%);color:#fff;z-index:30;box-shadow:4px 0 20px #102c6412}
+.sea-teacher-brand{height:172px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:1px;flex-shrink:0;padding:0 5px 12px}
+.sea-teacher-brand-mark{width:78px;height:68px;position:relative;display:grid;place-items:center;color:#12a7ff;margin-bottom:4px;filter:drop-shadow(0 4px 6px #001027)}
+.sea-teacher-brand-mark>svg:first-child{position:absolute;top:0;color:#ffc84d;fill:#ffc84d22}
+.sea-teacher-brand-mark>svg:last-child{position:absolute;bottom:0;color:#09a6ff;fill:#0b85e933}
+.sea-teacher-brand>strong{font-size:29px;line-height:1.05;letter-spacing:-.7px;font-weight:850}
+.sea-teacher-brand>span{font-size:14px;line-height:1.15;font-weight:650}
+.sea-teacher-nav{display:grid;gap:4px;overflow-y:auto;scrollbar-width:thin;scrollbar-color:#314d7b transparent;flex:1}
+.sea-teacher-nav button{height:46px;display:flex;align-items:center;gap:14px;width:100%;padding:0 13px;border:0;border-radius:11px;background:transparent;color:#e9efff;text-align:left;font-size:13px;font-weight:550;transition:background .18s ease,color .18s ease}
+.sea-teacher-nav button svg{flex:0 0 20px;color:#dbe6ff}
+.sea-teacher-nav button:hover{background:#ffffff12}
+.sea-teacher-nav button.active{background:linear-gradient(100deg,#0758e8,#0a42b8);box-shadow:0 6px 14px #0038a44a;color:#fff}
+.sea-teacher-nav button.active svg{color:#fff;fill:#ffffff16}
+.sea-teacher-nav-dot{margin-left:auto;color:#ff4563;font-size:24px;line-height:0}
+.sea-teacher-sidebar-footer{margin-top:14px;min-height:78px;display:flex;align-items:center;gap:11px;padding:12px 10px;border:1px solid #0b9ccf8c;border-radius:15px;background:linear-gradient(130deg,#08295d,#041943);box-shadow:0 0 20px #00b9e52b;flex-shrink:0}
+.sea-teacher-footer-star{font-size:23px;color:#ffd24e;text-shadow:0 0 10px #ffcc44}
+.sea-teacher-sidebar-footer div{display:grid;gap:2px;font-size:10px;line-height:1.35}
+.sea-teacher-sidebar-footer strong{font-size:10px;font-weight:750}
+.sea-teacher-sidebar-footer span:last-child{color:#dce6ff}
+.sea-teacher-topbar{grid-column:2;grid-row:1;position:sticky;top:0;z-index:25;height:76px;display:flex;align-items:center;justify-content:space-between;gap:22px;padding:0 26px 0 30px;background:#f8faffed;border-bottom:1px solid #e4e9f5;backdrop-filter:blur(14px);box-shadow:0 3px 12px #172f6410}
+.sea-teacher-search-wrap{position:relative;width:min(570px,60%);height:44px;display:flex;align-items:center;gap:13px;padding:0 16px;border-radius:24px;background:#e7ebf7;color:#18346a}
+.sea-teacher-search-wrap>svg{flex:0 0 auto}
+.sea-teacher-search-wrap input{width:100%;border:0;outline:0;background:transparent;color:#142b5b;font-size:14px}
+.sea-teacher-search-wrap input::placeholder{color:#21396b;opacity:1}
+.sea-teacher-search-clear{display:grid;place-items:center;padding:4px;border:0;background:transparent;color:#53648c}
+.sea-teacher-search-results{position:absolute;top:51px;left:0;right:0;display:grid;gap:0;padding:8px;border:1px solid var(--sea-border);border-radius:14px;background:#fff;box-shadow:0 15px 35px #10285a1c;z-index:60}
+.sea-teacher-search-results div{display:grid;gap:3px;padding:10px;border-radius:9px}
+.sea-teacher-search-results div:hover{background:#f4f7ff}
+.sea-teacher-search-results span,.sea-teacher-search-results p{font-size:12px;color:var(--sea-muted);margin:0}
+.sea-teacher-topbar-actions{display:flex;align-items:center;gap:20px}
+.sea-teacher-popover-anchor,.sea-teacher-profile-menu{position:relative}
+.sea-teacher-icon-button{position:relative;display:grid;place-items:center;width:42px;height:42px;border:0;background:transparent;color:#075df1;border-radius:12px}
+.sea-teacher-icon-button:hover,.sea-teacher-icon-button.is-active{background:#e8efff}
+.sea-teacher-bell-dot{position:absolute;top:6px;right:7px;width:8px;height:8px;border-radius:50%;background:#ff3f59;border:2px solid #f8faff}
+.sea-teacher-profile-trigger{display:flex;align-items:center;gap:11px;padding:0;border:0;background:transparent;color:#0c1e4b;text-align:left}
+.sea-teacher-avatar-photo{width:46px;height:46px;display:grid;place-items:center;border-radius:50%;border:3px solid #fff;background:linear-gradient(140deg,#d8e7ff,#9bb8e8);color:#123d7b;font-weight:800;box-shadow:0 2px 8px #0b24521b}
+.sea-teacher-profile-trigger-text{display:grid;gap:1px;min-width:0}
+.sea-teacher-profile-trigger-text strong{font-size:13px;white-space:nowrap;max-width:180px;overflow:hidden;text-overflow:ellipsis}
+.sea-teacher-profile-trigger-text small{font-size:11px;color:#54658a}
+.sea-teacher-profile-trigger>svg{color:#607092}
+.sea-teacher-popover{position:absolute;right:0;top:52px;width:270px;padding:16px;border:1px solid var(--sea-border);border-radius:14px;background:#fff;box-shadow:0 16px 38px #0b22551f;z-index:60}
+.sea-teacher-popover>strong{display:block;font-size:14px}
+.sea-teacher-popover p{margin:8px 0;color:var(--sea-muted);font-size:12px;line-height:1.5}
+.sea-teacher-popover small{color:var(--sea-muted);font-size:11px}
+.sea-teacher-profile-popover button{display:flex;align-items:center;gap:8px;width:100%;padding:9px 0;border:0;border-top:1px solid #eef1f8;background:transparent;color:#1c315f;text-align:left;font-size:12px}
+.sea-teacher-mobile-menu{display:none}
+.sea-teacher-main{grid-column:2;grid-row:2;min-width:0;padding:13px 20px 16px;display:grid;align-content:start;gap:14px}
+.sea-teacher-load-alert,.sea-teacher-notice{display:flex;align-items:center;gap:10px;padding:11px 14px;border:1px solid #f5d6a4;border-radius:12px;background:#fff8eb;color:#8b4a05;font-size:12px}
+.sea-teacher-load-alert span,.sea-teacher-notice span{flex:1}
+.sea-teacher-load-alert button,.sea-teacher-notice button{display:flex;align-items:center;gap:5px;border:0;background:transparent;color:inherit;font-weight:700}
+.sea-teacher-welcome-banner{position:relative;min-height:201px;display:flex;align-items:center;justify-content:space-between;gap:20px;overflow:hidden;padding:27px 23px 26px 36px;border-radius:14px;background:linear-gradient(90deg,#071d49 0%,#0a2857 38%,#0a2857d9 57%,#071d49a8 100%),url('/teacher-dashboard-hero.png') right center/auto 100% no-repeat,#071d49;color:#fff;box-shadow:0 5px 12px #1d37610c}
+.sea-teacher-welcome-banner:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#061b45 0%,#061b45f2 30%,#061b4540 63%,#061b45a6 100%);pointer-events:none}
+.sea-teacher-welcome-copy{position:relative;z-index:1;min-width:0}
+.sea-teacher-welcome-copy h1{margin:0 0 2px;font-size:clamp(24px,2.1vw,34px);font-weight:800;letter-spacing:-.75px;line-height:1.25}
+.sea-teacher-welcome-copy h1 span{font-size:.88em}
+.sea-teacher-welcome-copy>p{margin:3px 0 28px;font-size:clamp(18px,1.7vw,27px);font-weight:500}
+.sea-teacher-welcome-copy blockquote{margin:0;font-size:16px;font-style:italic;color:#e5edff}
+.sea-teacher-year-card{position:relative;z-index:2;display:flex;align-items:center;gap:16px;min-width:286px;padding:19px 18px;border:1px solid #0a9bff;border-radius:16px;background:#031d49e8;box-shadow:0 0 0 1px #124d8c5c,0 8px 25px #0013364d}
+.sea-teacher-year-card>svg{color:#4aa9ff;flex-shrink:0}
+.sea-teacher-year-card>div{display:grid;gap:5px}
+.sea-teacher-year-card span{font-size:11px;color:#e1eaff;font-weight:600}
+.sea-teacher-year-card strong{font-size:21px;line-height:1.1;white-space:nowrap}
+.sea-teacher-year-card select{width:max-content;max-width:100%;margin-top:8px;padding:7px 12px;border:0;border-radius:20px;background:#04b98b;color:#fff;font-size:11px;font-weight:750;outline-offset:3px}
+.sea-teacher-kpi-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:17px}
+.sea-teacher-kpi{position:relative;min-width:0;min-height:113px;display:flex;align-items:center;gap:15px;padding:17px 17px 30px;border-radius:13px;color:#fff;box-shadow:0 5px 13px #102b551b;overflow:hidden}
+.sea-teacher-kpi:after{content:"";position:absolute;left:0;right:0;bottom:0;height:28px;background:#ffffff15}
+.kpi-students{background:linear-gradient(125deg,#0872f4,#0962df)}
+.kpi-classes{background:linear-gradient(125deg,#0acb83,#08a879)}
+.kpi-subjects{background:linear-gradient(125deg,#625cf2,#4d55e6)}
+.kpi-workload{background:linear-gradient(125deg,#ff9a18,#ff793c)}
+.sea-teacher-kpi-icon{width:62px;height:62px;display:grid;place-items:center;flex:0 0 62px;border-radius:16px;background:#ffffff22;color:#fff}
+.sea-teacher-kpi>div{min-width:0;display:grid;gap:1px;position:relative;z-index:1}
+.sea-teacher-kpi>div>span{font-size:14px;font-weight:750;white-space:nowrap}
+.sea-teacher-kpi>div>strong{font-size:32px;line-height:1.1;font-weight:850;letter-spacing:-.5px}
+.sea-teacher-kpi>div>small{font-size:10px;opacity:.82;white-space:nowrap}
+.sea-teacher-kpi>button{position:absolute;right:14px;bottom:6px;z-index:2;display:flex;align-items:center;gap:5px;border:0;background:transparent;color:#fff;font-size:10px;font-weight:650}
+.sea-teacher-analytics-grid{display:grid;grid-template-columns:1fr 1fr 1.05fr;gap:14px}
+.sea-teacher-panel{min-width:0;overflow:hidden;padding:15px 16px 14px;border:1px solid #e5eaf5;border-radius:13px;background:#fff;box-shadow:0 2px 4px #0b245108}
+.sea-teacher-panel-heading{display:flex;align-items:center;justify-content:space-between;gap:9px;margin-bottom:14px}
+.sea-teacher-panel-title{display:flex;align-items:center;gap:10px;min-width:0}
+.sea-teacher-panel-icon{display:grid;place-items:center;color:#075df1;flex:0 0 auto}
+.sea-teacher-panel-heading h2{margin:0;font-size:15px;font-weight:800;letter-spacing:-.25px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sea-teacher-text-action{display:flex;align-items:center;gap:5px;flex-shrink:0;padding:6px 9px;border:1px solid #e1e7f4;border-radius:10px;background:#fbfcff;color:#203560;font-size:10px;font-weight:650}
+.sea-teacher-chart-panel{position:relative;min-height:238px;padding-bottom:38px}
+.sea-teacher-chart-content{display:flex;align-items:center;justify-content:space-around;gap:15px;min-height:135px}
+.sea-teacher-donut{width:139px;height:139px;position:relative;display:grid;place-items:center;flex:0 0 139px;border-radius:50%;background:conic-gradient(#dfe6f2 0 100%);}
+.sea-teacher-donut:after{content:"";position:absolute;inset:15px;border-radius:50%;background:#fff}
+.sea-teacher-donut-center{position:relative;z-index:1;display:grid;justify-items:center;gap:2px}
+.sea-teacher-donut-center strong{font-size:28px;line-height:1;font-weight:850;color:#172d5c}
+.sea-teacher-donut-center span{font-size:9px;color:#75819b}
+.sea-teacher-chart-legend{min-width:0;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:9px 8px;font-size:11px}
+.sea-teacher-chart-legend>span{display:flex;align-items:center;gap:8px;white-space:nowrap}
+.sea-teacher-chart-legend>span i{width:10px;height:10px;display:inline-block;border-radius:50%;flex:0 0 10px}
+.sea-teacher-chart-legend>strong{font-size:11px;text-align:right}
+.sea-teacher-chart-legend>p{grid-column:1/-1;margin:2px 0 0;color:#8993aa;font-size:9px;line-height:1.4}
+.legend-blue{background:#5266ec}.legend-orange{background:#ff891b}.legend-red{background:#ff3754}.legend-purple{background:#8a55f6}
+.sea-teacher-mini-bars{position:absolute;left:17px;right:17px;bottom:8px;height:45px;display:flex;align-items:flex-end;gap:4px;opacity:.42;overflow:hidden}
+.sea-teacher-mini-bars i{flex:1;max-width:20px;border-radius:3px 3px 0 0;background:linear-gradient(180deg,#5c9cf6,#b9d5ff)}
+.sea-teacher-mini-bars:before{content:"";position:absolute;left:0;right:0;top:6px;height:1px;background:#e5eaf5}
+.purple-bars i{background:linear-gradient(180deg,#9a7af8,#dfd3ff)}
+.sea-teacher-trend-panel{min-height:238px}
+.sea-teacher-trend-chart{position:relative;display:grid;grid-template-columns:31px minmax(0,1fr);height:170px;padding-top:5px}
+.sea-teacher-trend-y{display:flex;flex-direction:column;justify-content:space-between;padding:0 3px 14px 0;color:#2a3e6a;font-size:9px}
+.sea-teacher-trend-chart svg{width:100%;height:100%;overflow:visible}
+.sea-teacher-chart-grid path{fill:none;stroke:#dfe6f4;stroke-width:1}
+.sea-teacher-trend-chart svg text{fill:#253a6a;font-size:10px;text-anchor:middle}
+.sea-teacher-trend-empty{position:absolute;left:38px;right:0;top:48px;padding:12px 8px;text-align:center;border-radius:8px;background:#ffffffd9;color:#75819b;font-size:10px}
+.sea-teacher-lower-grid{display:grid;grid-template-columns:1.08fr 1.22fr 1.16fr;gap:14px}
+.sea-teacher-lower-grid>.sea-teacher-panel{min-height:193px}
+.sea-teacher-date-line{margin:-4px 0 8px;padding-bottom:8px;border-bottom:1px solid #e8edf6;color:#73809b;font-size:10px}
+.sea-teacher-schedule-list{display:grid;gap:0}
+.sea-teacher-schedule-row{min-height:29px;display:grid;grid-template-columns:8px minmax(96px,.95fr) 8px minmax(0,1.25fr);align-items:center;gap:8px;font-size:10px}
+.sea-teacher-schedule-time{white-space:nowrap;color:#203560;font-variant-numeric:tabular-nums}
+.sea-teacher-schedule-row strong{font-size:10px;font-weight:750;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.schedule-dot{width:8px;height:8px;border-radius:50%;display:block}
+.dot-0{background:#1465f6}.dot-1{background:#00a99c}.dot-2{background:#7954ed}.dot-3{background:#ff7c24}.dot-4{background:#d946ef}
+.sea-teacher-ai-planner-panel{background:linear-gradient(120deg,#fff 0%,#f6f7ff 65%,#e9edff 100%)}
+.sea-teacher-ai-planner-content{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:125px}
+.sea-teacher-ai-planner-content>div:first-child{max-width:70%;display:grid;gap:10px}
+.sea-teacher-ai-planner-content p{margin:0;font-size:11px;line-height:1.55;color:#182d5c}
+.sea-teacher-ai-button{display:flex;align-items:center;justify-content:center;gap:8px;width:max-content;max-width:100%;padding:10px 13px;border:0;border-radius:10px;background:linear-gradient(90deg,#6757f6,#7b35e8);color:#fff;font-size:10px;font-weight:800;box-shadow:0 5px 12px #5d3dd32a}
+.sea-teacher-ai-planner-content small{font-size:9px;color:#818ca7}
+.sea-teacher-ai-illustration{position:relative;width:92px;height:115px;display:grid;place-items:center;flex:0 0 92px;color:#6b8cff;border-radius:50%;background:radial-gradient(circle,#d8e4ff 0%,#edf1ff 56%,transparent 72%)}
+.sea-teacher-ai-illustration svg:first-child{position:absolute;top:12px;right:9px;color:#a38bff}
+.sea-teacher-ai-illustration svg:last-child{position:absolute;bottom:14px;filter:drop-shadow(0 5px 4px #3e5a9b33)}
+.sea-teacher-risk-panel .sea-teacher-panel-heading{margin-bottom:6px}
+.sea-teacher-empty-state{min-height:112px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:13px;text-align:center;color:#687692}
+.sea-teacher-empty-icon{width:32px;height:32px;display:grid;place-items:center;border-radius:10px;background:#f1f5ff;color:#6681c6}
+.sea-teacher-empty-state strong{font-size:11px;color:#34466e}
+.sea-teacher-empty-state p{max-width:260px;margin:0;font-size:10px;line-height:1.45;color:#8a95ad}
+.sea-teacher-bottom-grid{display:grid;grid-template-columns:1fr 1.15fr .9fr;gap:14px}
+.sea-teacher-allocation-list{display:grid;gap:0}
+.sea-teacher-allocation-list>div{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #edf1f8;font-size:11px}
+.sea-teacher-allocation-list>div:last-child{border-bottom:0}
+.sea-teacher-allocation-list span{color:#7a86a0;font-size:10px}
+.sea-teacher-recent-list{display:grid;gap:10px}
+.sea-teacher-recent-list>div{display:flex;align-items:center;gap:9px;min-width:0}
+.sea-teacher-recent-icon{width:28px;height:28px;display:grid;place-items:center;border-radius:9px;background:#edf8f4;color:#0aa37c;flex:0 0 auto}
+.sea-teacher-recent-list>div>div{display:grid;gap:2px;min-width:0;flex:1}
+.sea-teacher-recent-list strong{font-size:10px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sea-teacher-recent-list small,.sea-teacher-recent-list time{font-size:9px;color:#7c88a2}
+.sea-teacher-quick-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.sea-teacher-quick-actions button{display:flex;align-items:center;gap:7px;padding:10px 8px;border:1px solid #e5ebf6;border-radius:9px;background:#f9fbff;color:#263d6d;text-align:left;font-size:10px;font-weight:700}
+.sea-teacher-quick-actions button:hover{border-color:#a9c2ff;background:#f0f5ff}
+.sea-teacher-footer{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:5px 1px;color:#7c88a2;font-size:10px}
+.sea-teacher-footer>span:last-child{display:flex;gap:12px}
+.sea-teacher-footer button{display:inline-flex;align-items:center;gap:5px;border:0;background:transparent;color:#667697;font-size:10px}
+.sea-teacher-floating-assistant{position:fixed;right:18px;bottom:18px;z-index:45;display:flex;align-items:center;gap:10px;padding:9px 12px;border:1px solid #0a6af4;border-radius:28px;background:linear-gradient(100deg,#061b50,#062b77);color:#fff;box-shadow:0 7px 24px #06285a44;text-align:left}
+.sea-teacher-bot-mark{width:33px;height:33px;display:grid;place-items:center;border-radius:50%;background:#192d75;color:#66d8ff;border:1px solid #4383ff}
+.sea-teacher-floating-assistant>span:nth-child(2){display:grid;gap:1px}
+.sea-teacher-floating-assistant strong{font-size:10px}
+.sea-teacher-floating-assistant small{font-size:9px;color:#dce7ff}
+.sea-teacher-action-toast{position:fixed;right:18px;bottom:82px;z-index:80;max-width:min(460px,calc(100vw - 36px));display:flex;align-items:flex-start;gap:9px;padding:13px 14px;border:1px solid #e5c98f;border-radius:12px;background:#fff9ed;color:#80500d;box-shadow:0 10px 30px #14284a20;font-size:11px}
+.sea-teacher-action-toast span{flex:1;line-height:1.45}
+.sea-teacher-action-toast button{border:0;background:transparent;color:inherit;padding:0}
+@media (min-width:1500px){.sea-teacher-main{padding:14px 21px 18px;gap:15px}.sea-teacher-welcome-banner{min-height:201px}.sea-teacher-kpi{min-height:113px}.sea-teacher-chart-panel,.sea-teacher-trend-panel{min-height:238px}}
+@media (max-width:1280px){.sea-teacher-dashboard{grid-template-columns:198px minmax(0,1fr)}.sea-teacher-sidebar{padding-left:10px;padding-right:10px}.sea-teacher-main{padding:12px;gap:12px}.sea-teacher-kpi-grid{gap:10px}.sea-teacher-kpi{gap:10px;padding-left:12px;padding-right:12px}.sea-teacher-kpi-icon{width:48px;height:48px;flex-basis:48px}.sea-teacher-kpi>div>strong{font-size:28px}.sea-teacher-analytics-grid,.sea-teacher-lower-grid,.sea-teacher-bottom-grid{gap:10px}.sea-teacher-panel{padding:13px}.sea-teacher-donut{width:110px;height:110px;flex-basis:110px}.sea-teacher-donut:after{inset:12px}.sea-teacher-chart-legend{font-size:10px}}
+@media (max-width:1050px){.sea-teacher-analytics-grid{grid-template-columns:1fr 1fr}.sea-teacher-trend-panel{grid-column:1/-1}.sea-teacher-lower-grid{grid-template-columns:1fr 1fr}.sea-teacher-risk-panel{grid-column:1/-1}.sea-teacher-bottom-grid{grid-template-columns:1fr 1fr}.sea-teacher-bottom-grid>.sea-teacher-panel:last-child{grid-column:1/-1}.sea-teacher-kpi-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.sea-teacher-year-card{min-width:250px}}
+@media (max-width:760px){.sea-teacher-dashboard{display:block;min-height:100vh}.sea-teacher-sidebar{position:fixed;left:0;top:0;width:238px;height:100dvh;min-height:0;transform:translateX(-102%);transition:transform .22s ease;box-shadow:15px 0 35px #07183d40}.sea-teacher-sidebar.is-open{transform:translateX(0)}.sea-teacher-topbar{position:sticky;top:0;height:66px;padding:0 13px;gap:10px}.sea-teacher-mobile-menu{display:grid;place-items:center;width:38px;height:38px;flex:0 0 38px;border:1px solid #e0e7f5;border-radius:10px;background:#fff;color:#19386d}.sea-teacher-search-wrap{width:auto;flex:1;height:40px;padding:0 12px;gap:8px}.sea-teacher-search-wrap input{font-size:12px}.sea-teacher-topbar-actions{gap:7px}.sea-teacher-icon-button{width:34px;height:36px}.sea-teacher-profile-trigger{gap:5px}.sea-teacher-avatar-photo{width:35px;height:35px}.sea-teacher-profile-trigger-text{display:none}.sea-teacher-profile-trigger>svg{display:none}.sea-teacher-main{padding:11px;gap:11px}.sea-teacher-welcome-banner{min-height:210px;align-items:flex-start;flex-direction:column;padding:23px 20px;background-position:right center}.sea-teacher-welcome-copy h1{font-size:23px;max-width:100%}.sea-teacher-welcome-copy>p{font-size:17px;margin-bottom:13px}.sea-teacher-welcome-copy blockquote{font-size:13px}.sea-teacher-year-card{min-width:0;width:100%;padding:10px 13px;gap:10px}.sea-teacher-year-card>svg{width:28px}.sea-teacher-year-card strong{font-size:16px}.sea-teacher-year-card select{margin-top:2px}.sea-teacher-kpi-grid{gap:9px}.sea-teacher-kpi{min-height:100px;gap:8px;padding:12px 10px 27px;border-radius:11px}.sea-teacher-kpi-icon{width:39px;height:39px;flex-basis:39px;border-radius:12px}.sea-teacher-kpi-icon svg{width:25px}.sea-teacher-kpi>div>span{font-size:11px}.sea-teacher-kpi>div>strong{font-size:24px}.sea-teacher-kpi>div>small{font-size:9px}.sea-teacher-kpi>button{right:8px;font-size:9px}.sea-teacher-analytics-grid,.sea-teacher-lower-grid,.sea-teacher-bottom-grid{grid-template-columns:1fr}.sea-teacher-trend-panel,.sea-teacher-risk-panel,.sea-teacher-bottom-grid>.sea-teacher-panel:last-child{grid-column:auto}.sea-teacher-chart-panel,.sea-teacher-trend-panel{min-height:230px}.sea-teacher-chart-content{justify-content:center;gap:24px}.sea-teacher-donut{width:120px;height:120px;flex-basis:120px}.sea-teacher-panel-heading h2{font-size:14px}.sea-teacher-text-action{font-size:9px;padding:5px 7px}.sea-teacher-lower-grid>.sea-teacher-panel{min-height:175px}.sea-teacher-schedule-row{grid-template-columns:8px minmax(95px,.8fr) 8px minmax(0,1.2fr);font-size:9px}.sea-teacher-schedule-row strong{font-size:9px}.sea-teacher-footer{align-items:flex-start;flex-direction:column}.sea-teacher-floating-assistant{right:10px;bottom:10px;padding:7px 9px}.sea-teacher-floating-assistant small{max-width:150px}.sea-teacher-action-toast{right:10px;bottom:70px}}
+@media (max-width:420px){.sea-teacher-topbar{gap:7px}.sea-teacher-search-wrap{padding:0 9px}.sea-teacher-search-wrap>svg{width:16px}.sea-teacher-topbar-actions{gap:2px}.sea-teacher-kpi{gap:6px;padding-left:8px}.sea-teacher-kpi-icon{width:32px;height:32px;flex-basis:32px}.sea-teacher-kpi-icon svg{width:21px}.sea-teacher-kpi>div>span{font-size:10px}.sea-teacher-kpi>div>strong{font-size:22px}.sea-teacher-chart-content{gap:12px}.sea-teacher-donut{width:104px;height:104px;flex-basis:104px}.sea-teacher-chart-legend{gap:7px;font-size:9px}.sea-teacher-chart-legend>span{gap:5px}.sea-teacher-schedule-row{grid-template-columns:7px minmax(80px,.8fr) 7px minmax(0,1.2fr);gap:5px}}
+.sea-teacher-filter-label{display:flex;align-items:center;gap:6px;flex-shrink:0;padding:6px 9px;border:1px solid #e1e7f4;border-radius:10px;background:#fbfcff;color:#203560;font-size:10px;font-weight:650}
+
+/* Additive teacher workspace styles. Existing dashboard styles are untouched. */
+.sea-teacher-workspace{display:grid;gap:16px;min-width:0;color:#131416}
+.sea-teacher-workspace-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 24px;background:#fff;border:1px solid #dce3ec;border-radius:16px}
+.sea-teacher-workspace-eyebrow{font-size:10px;font-weight:800;letter-spacing:1.5px;color:#0324e0}
+.sea-teacher-workspace-heading h2{margin:5px 0;font-size:23px}
+.sea-teacher-workspace-heading p{margin:0;color:#626b78;font-size:13px}
+.sea-teacher-workspace-back{display:inline-flex;align-items:center;gap:7px;border:1px solid #d7deea;background:#fff;border-radius:9px;padding:10px 13px;color:#0324e0;font-weight:700;cursor:pointer}
+.sea-teacher-workspace-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.sea-teacher-workspace-stats article{background:#fff;border:1px solid #e0e6ef;border-radius:13px;padding:17px;display:grid;gap:8px}
+.sea-teacher-workspace-stats span{font-size:12px;color:#647084}
+.sea-teacher-workspace-stats strong{font-size:26px;color:#0324e0}
+.sea-teacher-workspace-toolbar{display:flex;gap:10px;flex-wrap:wrap;background:#fff;border:1px solid #e0e6ef;border-radius:13px;padding:14px}
+.sea-teacher-workspace-toolbar input,.sea-teacher-workspace-toolbar select,.sea-teacher-lesson-form input,.sea-teacher-lesson-form select,.sea-teacher-lesson-form textarea{width:100%;border:1px solid #d7deea;border-radius:8px;padding:10px 12px;background:#fff;color:#202938;font:inherit}
+.sea-teacher-workspace-toolbar input{flex:1;min-width:220px}
+.sea-teacher-workspace-table-wrap{overflow:auto;background:#fff;border:1px solid #e0e6ef;border-radius:13px}
+.sea-teacher-workspace-table{width:100%;border-collapse:collapse;min-width:520px}
+.sea-teacher-workspace-table th,.sea-teacher-workspace-table td{text-align:left;padding:13px 16px;border-bottom:1px solid #edf0f5;font-size:13px}
+.sea-teacher-workspace-table th{background:#f7f9fc;color:#596579;font-size:11px;text-transform:uppercase;letter-spacing:.5px}
+.sea-teacher-workspace-card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.sea-teacher-workspace-card{background:#fff;border:1px solid #e0e6ef;border-radius:14px;padding:19px}
+.sea-teacher-workspace-card-icon{display:grid;place-items:center;width:39px;height:39px;border-radius:11px;background:#edf2ff;color:#0324e0}
+.sea-teacher-workspace-card h3{margin:13px 0 6px;font-size:17px}
+.sea-teacher-workspace-card p,.sea-teacher-workspace-card small{color:#687386;font-size:12px}
+.sea-teacher-workspace-card ul{padding-left:18px;font-size:13px;line-height:1.8}
+.sea-teacher-workspace-note,.sea-teacher-workspace-empty,.sea-teacher-workspace-unavailable{background:#fff;border:1px solid #e0e6ef;border-radius:13px;padding:18px;color:#667085;font-size:13px}
+.sea-teacher-workspace-day{background:#fff;border:1px solid #e0e6ef;border-radius:13px;padding:15px 18px}
+.sea-teacher-workspace-day h3{margin:0 0 10px;font-size:15px;color:#0324e0}
+.sea-teacher-workspace-day>p{margin:0;color:#7b8492;font-size:12px}
+.sea-teacher-workspace-event{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid #edf0f5;font-size:13px}
+.sea-teacher-workspace-event span{color:#687386;white-space:nowrap}
+.sea-teacher-lesson-form,.sea-teacher-workspace-plan-list{display:grid;gap:13px;background:#fff;border:1px solid #e0e6ef;border-radius:14px;padding:20px}
+.sea-teacher-lesson-form h3,.sea-teacher-workspace-plan-list h3{margin:0;font-size:17px}
+.sea-teacher-lesson-form label{display:grid;gap:6px;font-size:12px;font-weight:700;color:#475467}
+.sea-teacher-lesson-form-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.sea-teacher-lesson-form button{justify-self:start;border:0;border-radius:9px;background:#0324e0;color:#fff;padding:11px 17px;font-weight:700;cursor:pointer}
+.sea-teacher-lesson-form button:disabled{opacity:.55;cursor:not-allowed}
+.sea-teacher-workspace-plan-list article{padding:14px;border:1px solid #edf0f5;border-radius:10px;display:grid;gap:7px}
+.sea-teacher-workspace-plan-list article span,.sea-teacher-workspace-plan-list article p{margin:0;color:#667085;font-size:12px;white-space:pre-wrap}
+.sea-teacher-workspace-alert,.sea-teacher-workspace-success{padding:12px 15px;border-radius:9px;font-size:13px}
+.sea-teacher-workspace-alert{background:#fff1f0;color:#a12720;border:1px solid #ffd6d2}
+.sea-teacher-workspace-success{background:#eefaf2;color:#176b36;border:1px solid #c9efd5}
+.sea-teacher-workspace-unavailable{text-align:center;padding:36px 20px}
+.sea-teacher-workspace-unavailable svg{color:#0324e0}
+.sea-teacher-workspace-unavailable h3{margin:10px 0 5px;color:#202938}
+.sea-teacher-workspace-unavailable p{max-width:620px;margin:0 auto;line-height:1.6}
+@media(max-width:900px){.sea-teacher-workspace-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.sea-teacher-workspace-card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.sea-teacher-workspace-heading{align-items:flex-start;flex-direction:column;padding:17px}.sea-teacher-workspace-card-grid,.sea-teacher-lesson-form-row{grid-template-columns:1fr}.sea-teacher-workspace-event{flex-direction:column;gap:4px}.sea-teacher-workspace-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+
+/* Teacher operations patch: forms and editable records */
+.sea-teacher-lesson-form { display: grid; gap: 14px; }
+.sea-teacher-lesson-form label { display: grid; gap: 6px; min-width: 0; }
+.sea-teacher-lesson-form input,
+.sea-teacher-lesson-form select,
+.sea-teacher-lesson-form textarea,
+.sea-teacher-workspace-table input,
+.sea-teacher-workspace-table select {
+  width: 100%; min-width: 0; box-sizing: border-box; padding: 10px 12px;
+  border: 1px solid var(--sea-border, #dbe3ef); border-radius: 9px;
+  background: var(--sea-surface, #fff); color: inherit; font: inherit;
+}
+.sea-teacher-lesson-form button,
+.sea-teacher-plan-list button,
+.sea-teacher-workspace-toolbar button {
+  border: 0; border-radius: 9px; padding: 10px 15px; cursor: pointer;
+  background: var(--sea-primary, #2457d6); color: #fff; font-weight: 650;
+}
+.sea-teacher-lesson-form button:disabled { opacity: .6; cursor: wait; }
+.sea-teacher-plan-list { display: grid; gap: 12px; margin-top: 22px; }
+.sea-teacher-plan-list article { display: grid; gap: 8px; padding: 16px; border: 1px solid var(--sea-border, #e1e7f0); border-radius: 12px; background: var(--sea-surface, #fff); }
+.sea-teacher-plan-list article span { color: var(--sea-muted, #667085); font-size: .9rem; }
+.sea-teacher-plan-list article p { margin: 0; white-space: pre-wrap; }
+@media (max-width: 720px) {
+  .sea-teacher-lesson-form-row { display: grid; grid-template-columns: 1fr !important; }
+  .sea-teacher-workspace-table-wrap { overflow-x: auto; }
+  .sea-teacher-workspace-table { min-width: 650px; }
+}

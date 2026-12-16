@@ -1,0 +1,7 @@
+SEA TEACHER FUNCTIONALITY PATCH
+- apply_teacher_functionality_patch.py: safe additive installer with timestamped backup
+- payload/teacher_models.fragment.py: attendance, assessment, marks, homework models
+- payload/teacher_api.fragment.py: teacher-scoped secured APIs
+- payload/TeacherDashboard.jsx: teacher dashboard workflows
+- payload/TeacherDashboard.css.append: responsive form/table styles
+- README_INSTALLATION.md: install and test instructions

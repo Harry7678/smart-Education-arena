@@ -1,0 +1,29 @@
+
+/* Teacher operations patch: forms and editable records */
+.sea-teacher-lesson-form { display: grid; gap: 14px; }
+.sea-teacher-lesson-form label { display: grid; gap: 6px; min-width: 0; }
+.sea-teacher-lesson-form input,
+.sea-teacher-lesson-form select,
+.sea-teacher-lesson-form textarea,
+.sea-teacher-workspace-table input,
+.sea-teacher-workspace-table select {
+  width: 100%; min-width: 0; box-sizing: border-box; padding: 10px 12px;
+  border: 1px solid var(--sea-border, #dbe3ef); border-radius: 9px;
+  background: var(--sea-surface, #fff); color: inherit; font: inherit;
+}
+.sea-teacher-lesson-form button,
+.sea-teacher-plan-list button,
+.sea-teacher-workspace-toolbar button {
+  border: 0; border-radius: 9px; padding: 10px 15px; cursor: pointer;
+  background: var(--sea-primary, #2457d6); color: #fff; font-weight: 650;
+}
+.sea-teacher-lesson-form button:disabled { opacity: .6; cursor: wait; }
+.sea-teacher-plan-list { display: grid; gap: 12px; margin-top: 22px; }
+.sea-teacher-plan-list article { display: grid; gap: 8px; padding: 16px; border: 1px solid var(--sea-border, #e1e7f0); border-radius: 12px; background: var(--sea-surface, #fff); }
+.sea-teacher-plan-list article span { color: var(--sea-muted, #667085); font-size: .9rem; }
+.sea-teacher-plan-list article p { margin: 0; white-space: pre-wrap; }
+@media (max-width: 720px) {
+  .sea-teacher-lesson-form-row { display: grid; grid-template-columns: 1fr !important; }
+  .sea-teacher-workspace-table-wrap { overflow-x: auto; }
+  .sea-teacher-workspace-table { min-width: 650px; }
+}

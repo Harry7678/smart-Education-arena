@@ -1,0 +1,103 @@
+/* SEA GLOBAL SCROLL FIX */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+  height: auto !important;
+  margin: 0;
+  overflow-x: hidden !important;
+  overflow-y: auto !important;
+  scroll-behavior: smooth;
+}
+
+body {
+  position: relative;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  height: auto !important;
+  overflow: visible !important;
+}
+
+/* Main application and dashboard containers */
+.app,
+.App,
+.app-shell,
+.AppShell,
+.app-container,
+.dashboard-layout,
+.teacher-dashboard,
+.dashboard-main,
+.main-content,
+.content-area,
+.page-content,
+.main-page,
+.workspace {
+  min-height: 100vh;
+  height: auto !important;
+  max-height: none !important;
+  overflow: visible !important;
+}
+
+/* Dashboard sections must not be clipped */
+.dashboard-content,
+.dashboard-body,
+.dashboard-page,
+.teacher-dashboard-content,
+.main-panel {
+  min-height: 0;
+  height: auto !important;
+  max-height: none !important;
+  overflow: visible !important;
+}
+
+/* Login and authentication pages */
+.login-page,
+.login-screen,
+.login-wrapper,
+.login-container,
+.auth-page,
+.auth-screen,
+.auth-container {
+  min-height: 100vh;
+  min-height: 100svh;
+  height: auto !important;
+  max-height: none !important;
+  overflow-x: hidden !important;
+  overflow-y: visible !important;
+  padding-top: 24px;
+  padding-bottom: 32px;
+}
+
+/* Login cards and forms should fit smaller screens */
+.login-card,
+.login-form-container,
+.auth-card,
+.auth-form-container {
+  height: auto !important;
+  max-height: none !important;
+  flex-shrink: 0;
+  overflow: visible !important;
+}
+
+/* Laptop and smaller screens */
+@media (max-height: 800px) {
+  .login-page,
+  .login-screen,
+  .login-wrapper,
+  .login-container,
+  .auth-page,
+  .auth-screen,
+  .auth-container {
+    align-items: flex-start !important;
+    padding-top: 16px;
+    padding-bottom: 24px;
+  }
+}

@@ -1,0 +1,407 @@
+.sea-timetable {
+  width: 100%;
+  padding: 24px;
+  color: var(--text-primary, #172033);
+  box-sizing: border-box;
+}
+
+.sea-timetable * {
+  box-sizing: border-box;
+}
+
+.sea-timetable-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.sea-timetable-header h1 {
+  margin: 8px 0;
+  font-size: clamp(24px, 3vw, 32px);
+  font-weight: 800;
+}
+
+.sea-timetable-header p {
+  margin: 0;
+  color: var(--text-secondary, #64748b);
+  line-height: 1.6;
+}
+
+.sea-timetable-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.sea-timetable-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.sea-timetable-stat {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+  padding: 18px;
+  background: var(--card-bg, #fff);
+  border: 1px solid var(--border-color, #e2e8f0);
+  border-radius: 14px;
+}
+
+.sea-timetable-stat-icon {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.sea-timetable-stat span,
+.sea-timetable-status-label {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--text-secondary, #64748b);
+  font-size: 12px;
+}
+
+.sea-timetable-stat strong {
+  display: block;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.sea-timetable-status {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding: 18px 20px;
+  margin-bottom: 22px;
+  background: var(--card-bg, #fff);
+  border: 1px solid var(--border-color, #e2e8f0);
+  border-radius: 14px;
+}
+
+.sea-timetable-status strong {
+  font-size: 14px;
+}
+
+.sea-timetable-draft {
+  display: inline-block;
+  padding: 5px 10px;
+  color: #92400e;
+  background: #fef3c7;
+  border-radius: 20px;
+  font-size: 12px !important;
+}
+
+.sea-timetable-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.sea-timetable-tabs,
+.sea-timetable-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.sea-timetable-tabs {
+  padding: 5px;
+  background: var(--surface-bg, #f1f5f9);
+  border-radius: 12px;
+}
+
+.sea-timetable-tabs button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 9px;
+  background: transparent;
+  color: var(--text-secondary, #64748b);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.sea-timetable-tabs button.active {
+  color: #1d4ed8;
+  background: var(--card-bg, #fff);
+  box-shadow: 0 1px 4px #00000012;
+}
+
+.sea-timetable-controls select {
+  min-width: 190px;
+  max-width: 100%;
+  padding: 11px 14px;
+  border: 1px solid var(--border-color, #cbd5e1);
+  border-radius: 10px;
+  background: var(--card-bg, #fff);
+  color: var(--text-primary, #172033);
+  font: inherit;
+}
+
+.sea-timetable-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border: 1px solid var(--border-color, #cbd5e1);
+  border-radius: 10px;
+  background: var(--card-bg, #fff);
+  color: var(--text-primary, #172033);
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.sea-timetable-button:hover {
+  border-color: #2563eb;
+  color: #2563eb;
+}
+
+.sea-timetable-download {
+  border-color: #2563eb;
+  background: #2563eb;
+  color: #fff;
+}
+
+.sea-timetable-download:hover {
+  background: #1d4ed8;
+  color: #fff;
+}
+
+.sea-timetable-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  background: var(--card-bg, #fff);
+  border: 1px solid var(--border-color, #e2e8f0);
+  border-radius: 14px;
+}
+
+.sea-timetable-table {
+  width: 100%;
+  min-width: 850px;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.sea-timetable-table th,
+.sea-timetable-table td {
+  padding: 12px;
+  border-right: 1px solid var(--border-color, #e2e8f0);
+  border-bottom: 1px solid var(--border-color, #e2e8f0);
+  text-align: left;
+  vertical-align: top;
+}
+
+.sea-timetable-table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--surface-bg, #f8fafc);
+  color: var(--text-primary, #172033);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.sea-timetable-table tr:last-child th,
+.sea-timetable-table tr:last-child td {
+  border-bottom: 0;
+}
+
+.sea-timetable-table th:last-child,
+.sea-timetable-table td:last-child {
+  border-right: 0;
+}
+
+.sea-timetable-period-heading,
+.sea-timetable-period-cell {
+  min-width: 105px;
+  background: var(--surface-bg, #f8fafc);
+}
+
+.sea-timetable-period-cell strong,
+.sea-timetable-period-cell span {
+  display: block;
+}
+
+.sea-timetable-period-cell strong {
+  margin-bottom: 5px;
+  font-size: 13px;
+}
+
+.sea-timetable-period-cell span {
+  color: var(--text-secondary, #64748b);
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.sea-timetable-lesson {
+  min-height: 58px;
+  padding: 10px;
+  border-left: 3px solid #3b82f6;
+  border-radius: 7px;
+  background: #eff6ff;
+}
+
+.sea-timetable-lesson strong,
+.sea-timetable-lesson span {
+  display: block;
+}
+
+.sea-timetable-lesson strong {
+  margin-bottom: 6px;
+  color: #1e3a8a;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.sea-timetable-lesson span {
+  color: #475569;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.sea-timetable-empty {
+  color: var(--text-secondary, #94a3b8);
+}
+
+.sea-timetable-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+  color: var(--text-secondary, #64748b);
+  font-size: 12px;
+}
+
+.sea-timetable-loading,
+.sea-timetable-error {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 30px;
+  border: 1px solid var(--border-color, #e2e8f0);
+  border-radius: 14px;
+  background: var(--card-bg, #fff);
+}
+
+.sea-timetable-error {
+  align-items: flex-start;
+  color: #b91c1c;
+}
+
+.sea-timetable-error h3 {
+  margin: 0 0 8px;
+}
+
+.sea-timetable-error p {
+  margin: 0 0 14px;
+}
+
+.sea-timetable-validation-error {
+  display: flex;
+  gap: 12px;
+  padding: 16px;
+  margin-bottom: 18px;
+  border: 1px solid #fecaca;
+  border-radius: 12px;
+  background: #fef2f2;
+  color: #991b1b;
+}
+
+.sea-timetable-validation-error ul {
+  margin: 8px 0 0;
+  padding-left: 20px;
+}
+
+.sea-spin {
+  animation: sea-timetable-spin 1s linear infinite;
+}
+
+@keyframes sea-timetable-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 1000px) {
+  .sea-timetable-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .sea-timetable {
+    padding: 14px;
+  }
+
+  .sea-timetable-header {
+    flex-direction: column;
+  }
+
+  .sea-timetable-stats {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .sea-timetable-stat {
+    padding: 12px;
+    gap: 10px;
+  }
+
+  .sea-timetable-stat-icon {
+    width: 34px;
+    height: 34px;
+  }
+
+  .sea-timetable-stat strong {
+    font-size: 18px;
+  }
+
+  .sea-timetable-tabs,
+  .sea-timetable-tabs button,
+  .sea-timetable-controls,
+  .sea-timetable-controls select {
+    width: 100%;
+  }
+
+  .sea-timetable-tabs button {
+    justify-content: center;
+  }
+
+  .sea-timetable-controls {
+    align-items: stretch;
+  }
+
+  .sea-timetable-controls select,
+  .sea-timetable-controls a {
+    flex: 1;
+  }
+
+  .sea-timetable-status {
+    gap: 16px;
+  }
+}

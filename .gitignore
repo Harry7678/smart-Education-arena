@@ -1,0 +1,83 @@
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Node dependencies and builds
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+build/
+**/build/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local databases and database backups
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+
+# Temporary and editor files
+*.log
+.DS_Store
+.vscode/
+.idea/
+
+# ZIP archives and generated backup bundles
+*.zip
+
+# Python backup and recovery files
+*.bak
+*.backup
+*.backup-*
+*.before-*
+*.pre-*
+*.login-backup
+*.assignments-backup
+*.recovery_*
+*.sea-mega-backup-*
+
+# Historical source backups
+**/*.before-*
+**/*.backup*
+**/*_backup*
+**/*-backup-*
+**/*login-backup*
+**/*pre-auth*
+**/SEA_TEACHER_PATCH_BACKUP_*/
+**/.sea-teacher-dashboard-backup-*/
+
+# Local recovery folders
+SEA_PHASE1_BACKUP/
+**/New folder/
+
+# Generated timetable reports
+smart-education-arena/SEA_Timetable_PDFs/
+smart-education-arena/SEA_Final_Timetables_2026_2027_PDFs/
+smart-education-arena/generated_timetables/
+smart-education-arena/SEA_Render_Test*.pdf
+
+# Historical source versions
+**/*.before_*
+**/*.before-*
+**/*.pre-*
+**/*.backup*
+**/*_backup*
+**/*-backup-*
+**/*login-backup*
+**/*proxy-backup*
+**/SEA_TEACHER_PATCH_BACKUP_*/
+**/.sea-teacher-dashboard-backup-*/
